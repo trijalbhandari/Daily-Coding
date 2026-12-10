@@ -22,3 +22,7 @@ node_modules/
 
 # Python cache
 __pycache__/
+
+# Test output and cache
+Testing/
+.cache/
