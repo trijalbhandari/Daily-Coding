@@ -20,13 +20,10 @@ node_modules/
 .env
 .env.*
 
-<<<<<<< HEAD
 # Python cache
 __pycache__/
-=======
 # test output & cache
 Testing/
 .cache/
 
 .vscode/
->>>>>>> 3d61db8 (Add first DSA program)
