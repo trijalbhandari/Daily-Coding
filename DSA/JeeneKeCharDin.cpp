@@ -46,8 +46,14 @@ void HeapSort(vector<int>&A,int N)
 }
 
 /*****************************************************************************************************************************/
+int InsertHeap(vector<int>A,int N,int x)
+{
 
+}
+int DeleteHeap(vector<int>A,int N)
+{
 
+}
 int main()
 {
     vector<int>arr;
@@ -63,5 +69,7 @@ int main()
     HeapSort(arr, arr.size());
     for(int i=0; i<arr.size(); i++)
         cout<<arr[i]<<" ";
+        BuildMaxHeap(arr,8);
+      cout << DeleteHeap(arr,8);
 
 }
