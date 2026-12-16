@@ -46,14 +46,19 @@ void HeapSort(vector<int>&A,int N)
 }
 
 /*****************************************************************************************************************************/
-int InsertHeap(vector<int>A,int N,int x)
+
+/*****************************************************************************************************************************/
+int HeapDeletion(vector<int>&A,int n)
 {
+    int x=A[0];
+    A[0]=A[n-1];
+    A.pop_back();
+    MaxHeapify(A,0,n-1);
+    return x;
 
 }
-int DeleteHeap(vector<int>A,int N)
-{
-    
-}
+/*****************************************************************************************************************************/
+
 int main()
 {
     vector<int>arr;
@@ -66,10 +71,18 @@ int main()
     arr.push_back(15);
     arr.push_back(12);
     arr.push_back(17);
-    HeapSort(arr, arr.size());
-    for(int i=0; i<arr.size(); i++)
-        cout<<arr[i]<<" ";
-        BuildMaxHeap(arr,8);
-      cout << DeleteHeap(arr,8);
+    
+    BuildMaxHeap(arr, 8);
+    int N=8;
+    cout<<HeapDeletion(arr,N)<<",";
+    N=N-1;
+    cout<<HeapDeletion(arr,N)<<",";
+    N=N-2;
+    cout<<HeapDeletion(arr,N)<<",";
+    N=N-3;
+    cout<<HeapDeletion(arr,N)<<",";
+    N=N-4;
+     cout<<HeapDeletion(arr,N)<<",";
+    N=N-5;
 
 }
