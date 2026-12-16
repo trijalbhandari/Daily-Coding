@@ -52,7 +52,7 @@ int InsertHeap(vector<int>A,int N,int x)
 }
 int DeleteHeap(vector<int>A,int N)
 {
-
+    
 }
 int main()
 {
